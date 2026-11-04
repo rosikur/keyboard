@@ -54,12 +54,12 @@ thats it have fun!
 
 | Item | QNT | Price | Link | Details |
 | --- | --- | --- | --- | --- |
-| Switches | 162 | 13.39/45 * 4 = 53.56 EUR = 62.48 USD | [AliExpress](https://a.aliexpress.com/_EJTCEpM) | AKKO v3 pro cream blue |
-| Keycaps | 2 sets | 16.99 EUR * 2 = 33.98 EUR = 39.64 USD | [AliExpress](https://a.aliexpress.com/_Eyr32DU) | Cuul MC keycaps |
+| Switches | 162 | 20.41 * 2 = 40.82 EUR + 5 EUR Duties = 51.57 USD | [AliExpress](https://a.aliexpress.com/_EJTCEpM) | AKKO v3 pro cream blue |
+| Keycaps | 1 set | 17.69 EUR + 5 EUR Duty = 22.96 EUR = 25.86 USD | [AliExpress](https://a.aliexpress.com/_Eyr32DU) | Cuul MC keycaps |
 | Diodes | 160 | 1.39 * 2 + duties = 5.78 | [AliExpress](https://a.aliexpress.com/_EGyImLY) | |
-| Rotary Encoder | 2 | 6.49 + duties 3 EUR = 9.49 EUR | [AliExpress](https://a.aliexpress.com/_EjwhFqK) | |
-| Orpheus Pico | 2 | 3.05 * 2 + duties = 9.10 | [AliExpress](https://a.aliexpress.com/_ExrMmQe) | In reality, it is a knockoff Pi Pico |
+| Rotary Encoder | 2 | 6.49 + duties 5 EUR = 9.49 EUR | [AliExpress](https://a.aliexpress.com/_EjwhFqK) | |
+| Orpheus Pico | 2 | 3.05 * 2 + duties 5 EUR = 9.10 | [AliExpress](https://a.aliexpress.com/_ExrMmQe) | In reality, it is a knockoff Pi Pico |
 | PCB | | 37.39 | | |
 | Cable | | 6.49 + duties = 9.49 | [AliExpress](https://a.aliexpress.com/_EwkdJdC) | |
-| MX Stab | | 6.19 + duties = 9.19 | [AliExpress](https://a.aliexpress.com/_EHf4OAA) | |
-| **Total** | | **167.98 EUR = 196.01 USD** | | |
+| MX Stab | | 19.16 EUR = 21.59 USD | [AliExpress](https://a.aliexpress.com/_EHf4OAA) | |
+| **Total** | | **107.75 + PCB EUR = 120.93 USD + PCB** | | |
