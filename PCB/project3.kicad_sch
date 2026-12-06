@@ -1630,6 +1630,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "PCM_marbastlib-mx:MX_stab"
 			(pin_names
 				(offset 1.016)
@@ -2315,6 +2414,12 @@
 		(uuid "437fe9dc-cbbc-4b0e-8218-5ee9ac3d3236")
 	)
 	(junction
+		(at 125.73 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "43a1e230-2100-4922-8912-330691991838")
+	)
+	(junction
 		(at 279.4 83.82)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2331,12 +2436,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4889885d-1d6c-4b3a-a90d-64aa3c74461c")
-	)
-	(junction
-		(at 127 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4ad4d87c-c720-4a17-94ca-78c80c1ed378")
 	)
 	(junction
 		(at 137.16 133.35)
@@ -2397,12 +2496,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ba52954-18c5-4c0e-8977-bc9f76e73778")
-	)
-	(junction
-		(at 127 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ce65cb5-34e7-4ed2-bcb4-bf3dedd6be51")
 	)
 	(junction
 		(at 77.47 76.2)
@@ -2501,12 +2594,6 @@
 		(uuid "783ed2e0-fb7b-4e59-8c1f-d4a2413a6ac6")
 	)
 	(junction
-		(at 302.26 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d93ed89-45b5-43f6-982a-cc76010421e1")
-	)
-	(junction
 		(at 77.47 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2597,6 +2684,12 @@
 		(uuid "8a87b60b-a1d9-4f60-a217-0061f80cba21")
 	)
 	(junction
+		(at 127 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b2680dd-a441-4024-be1f-65ad4587931a")
+	)
+	(junction
 		(at 119.38 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2607,12 +2700,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c357bb6-a767-4702-b888-c6073b0abaa9")
-	)
-	(junction
-		(at 137.16 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8c7a5f86-15a1-4c79-80c6-87e395c278ce")
 	)
 	(junction
 		(at 127 125.73)
@@ -2739,6 +2826,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afa5fc7b-2843-4ae5-b134-d3649ee20db9")
+	)
+	(junction
+		(at 138.43 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2fc0ece-2415-4dbc-93b8-891412bc7216")
 	)
 	(junction
 		(at 175.26 125.73)
@@ -2919,12 +3012,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb6f9a2b-bb7d-434d-93dc-26a1e6bfce86")
-	)
-	(junction
-		(at 302.26 113.03)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fc497005-b259-4046-b9c2-0b506edfe180")
 	)
 	(junction
 		(at 224.79 125.73)
@@ -3123,6 +3210,16 @@
 			(type default)
 		)
 		(uuid "196e29ba-84a5-4b3a-8a93-6cec0ea3195f")
+	)
+	(wire
+		(pts
+			(xy 125.73 91.44) (xy 127 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19811d34-4734-4ad5-8daa-3cc5e0b604fc")
 	)
 	(wire
 		(pts
@@ -3376,6 +3473,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 91.44) (xy 137.16 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "396affa0-1dd0-44e0-85f3-9c045c6dedca")
+	)
+	(wire
+		(pts
 			(xy 241.3 139.7) (xy 241.3 157.48)
 		)
 		(stroke
@@ -3383,16 +3490,6 @@
 			(type default)
 		)
 		(uuid "3a4b83c6-bb54-41bd-914b-c33b42e312f4")
-	)
-	(wire
-		(pts
-			(xy 302.26 113.03) (xy 302.26 123.19)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3b69a73d-043b-418b-9c40-7e2b12699fea")
 	)
 	(wire
 		(pts
@@ -3616,16 +3713,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 99.06) (xy 152.4 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5ef3bdf6-5e3a-4b6b-9828-0f7b68d06da4")
-	)
-	(wire
-		(pts
 			(xy 189.23 83.82) (xy 205.74 83.82)
 		)
 		(stroke
@@ -3716,7 +3803,7 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 76.2) (xy 302.26 91.44)
+			(xy 302.26 76.2) (xy 302.26 123.19)
 		)
 		(stroke
 			(width 0)
@@ -4096,6 +4183,16 @@
 	)
 	(wire
 		(pts
+			(xy 127 92.71) (xy 127 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "969c261f-1862-4918-9200-acb9f088dd7d")
+	)
+	(wire
+		(pts
 			(xy 146.05 83.82) (xy 162.56 83.82)
 		)
 		(stroke
@@ -4246,7 +4343,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 91.44) (xy 127 113.03)
+			(xy 125.73 91.44) (xy 125.73 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4256,7 +4353,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 88.9) (xy 119.38 88.9)
+			(xy 125.73 88.9) (xy 119.38 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4303,6 +4400,16 @@
 			(type default)
 		)
 		(uuid "ac167550-78c7-4b4e-b3d8-a3aca779119e")
+	)
+	(wire
+		(pts
+			(xy 138.43 99.06) (xy 152.4 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac90f999-5cdb-4ea2-be7d-b48d8299f887")
 	)
 	(wire
 		(pts
@@ -4406,6 +4513,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 92.71) (xy 127 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b658d68f-1265-4537-be0d-3e6fe6653275")
+	)
+	(wire
+		(pts
 			(xy 269.24 78.74) (xy 269.24 76.2)
 		)
 		(stroke
@@ -4476,7 +4593,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 99.06) (xy 137.16 99.06)
+			(xy 120.65 99.06) (xy 138.43 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4786,16 +4903,6 @@
 	)
 	(wire
 		(pts
-			(xy 302.26 91.44) (xy 302.26 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed433992-6f15-4bf5-85c0-9135c1a2329c")
-	)
-	(wire
-		(pts
 			(xy 201.93 133.35) (xy 218.44 133.35)
 		)
 		(stroke
@@ -4816,7 +4923,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 91.44) (xy 127 88.9)
+			(xy 125.73 91.44) (xy 125.73 88.9)
 		)
 		(stroke
 			(width 0)
@@ -5772,7 +5879,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "063c57d9-eae5-4661-91db-aed8a67080b6")
 		(property "Reference" "D19"
 			(at 171.45 115.5699 90)
@@ -5861,110 +5967,6 @@
 			(project "project3"
 				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
 					(reference "D19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148")
-		(at 312.42 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09ccedac-b177-422c-8f58-b8e7e1c17e0a")
-		(property "Reference" "D28"
-			(at 314.96 115.5699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 314.96 118.1099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 312.42 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 312.42 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 312.42 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 312.42 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 312.42 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "45754978-b876-4f22-9340-8305160ec0e8")
-		)
-		(pin "1"
-			(uuid "620ca221-392a-4907-a833-7373bd18a413")
-		)
-		(instances
-			(project "project3"
-				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
-					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -6861,6 +6863,82 @@
 			(project "project3"
 				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 96.52 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1ac94b14-eb32-4804-8f05-780682ff6069")
+		(property "Reference" "H2"
+			(at 99.06 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 99.06 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 96.52 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 96.52 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "project3"
+				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -10765,6 +10843,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 96.52 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d6172ba-20ba-4eff-b97e-5ccd86904ab0")
+		(property "Reference" "H1"
+			(at 99.06 181.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 99.06 184.1499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 96.52 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 96.52 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "project3"
+				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148")
 		(at 267.97 95.25 90)
 		(unit 1)
@@ -11503,86 +11657,6 @@
 			(project "project3"
 				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
 					(reference "SW11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 307.34 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60393cbe-7c99-4205-beaf-1e54e1c683b4")
-		(property "Reference" "SW28"
-			(at 307.34 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 307.34 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
-			(at 307.34 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 307.34 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 307.34 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fc2eaf6d-5483-47c7-8554-748697991634")
-		)
-		(pin "1"
-			(uuid "91aaa04b-747c-4ebd-a5fb-4bd12bb4d965")
-		)
-		(instances
-			(project "project3"
-				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
-					(reference "SW28")
 					(unit 1)
 				)
 			)
@@ -13933,7 +14007,7 @@
 	)
 	(symbol
 		(lib_id "Diode:1N4148")
-		(at 137.16 95.25 90)
+		(at 138.43 95.25 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13944,7 +14018,7 @@
 		(fields_autoplaced yes)
 		(uuid "86f779de-5b4b-49d3-b78a-6a221b9613ed")
 		(property "Reference" "D69"
-			(at 139.7 93.9799 90)
+			(at 140.97 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13955,7 +14029,7 @@
 			)
 		)
 		(property "Value" "1N4148"
-			(at 139.7 96.5199 90)
+			(at 140.97 96.5199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13966,7 +14040,7 @@
 			)
 		)
 		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 137.16 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13977,7 +14051,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 137.16 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13988,7 +14062,7 @@
 			)
 		)
 		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 137.16 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13999,7 +14073,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 137.16 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14010,7 +14084,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 137.16 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15664,6 +15738,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 96.52 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7101022-a8a3-410d-a192-f695607a6843")
+		(property "Reference" "H3"
+			(at 99.06 191.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 99.06 194.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 96.52 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 96.52 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "project3"
+				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 229.87 157.48 0)
 		(unit 1)
@@ -16658,110 +16808,6 @@
 			(project "project3"
 				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
 					(reference "SW80")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Diode:1N4148")
-		(at 312.42 95.25 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b7ded5e8-7cfb-45ce-8ca1-26d641ca466c")
-		(property "Reference" "D80"
-			(at 314.96 93.9799 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N4148"
-			(at 314.96 96.5199 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
-			(at 312.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
-			(at 312.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
-			(at 312.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 312.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 312.42 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "23aa64a9-709c-4fe4-a73e-1380ee114fc1")
-		)
-		(pin "1"
-			(uuid "1cab3b1d-4d86-407b-a7b3-8f027809eef4")
-		)
-		(instances
-			(project "project3"
-				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
-					(reference "D80")
 					(unit 1)
 				)
 			)
@@ -18466,86 +18512,6 @@
 			(project "project3"
 				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
 					(reference "SW43")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_Push")
-		(at 307.34 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dbd1def6-2fe5-4c30-af8c-d018fa850a83")
-		(property "Reference" "SW81"
-			(at 307.34 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_Push"
-			(at 307.34 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_1u"
-			(at 307.34 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 307.34 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 307.34 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ebab3399-1c1f-4c7d-bd39-29aa8a7f809a")
-		)
-		(pin "1"
-			(uuid "af7d40f9-6ef1-4f14-a87e-0354e8d091ae")
-		)
-		(instances
-			(project "project3"
-				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
-					(reference "SW81")
 					(unit 1)
 				)
 			)
@@ -20302,6 +20268,82 @@
 			(project "project3"
 				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
 					(reference "D22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 96.52 198.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f229955c-83ff-4a60-99cb-364247ff2436")
+		(property "Reference" "H4"
+			(at 99.06 196.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 99.06 199.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 96.52 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 96.52 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "project3"
+				(path "/3b0479c5-6d56-4730-b801-867696abb8b5"
+					(reference "H4")
 					(unit 1)
 				)
 			)

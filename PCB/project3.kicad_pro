@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 2.54
+          "drill": 1.524,
+          "height": 2.3,
+          "width": 2.3
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -70,7 +70,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "items_not_allowed|385826000|29718000|2ff5b7d6-3e04-4c4b-ae5d-a38549a59e93|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -524,7 +529,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "prod/",
+      "plot": "C:/Users/rosi__/Downloads/gerberskeeb/new/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -680,7 +685,7 @@
         "uuid": "3b0479c5-6d56-4730-b801-867696abb8b5"
       }
     ],
-    "used_designators": "D42,D67-80,SW67-81,S4",
+    "used_designators": "D42,D67-80,H1-4,SW67-81,S4",
     "variants": []
   },
   "sheets": [
